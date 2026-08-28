@@ -1,0 +1,10 @@
+# Duplicate source sequence; the normalized frames/ directory is the version used by the site.
+imgs/
+
+# Uploaded separately because the 293-frame sequence is intentionally kept out of Git.
+frames/
+
+# Local operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini

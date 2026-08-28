@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="J Global Solutions connects clients with trusted architecture, engineering, and construction professionals across Sri Lanka.">
+  <meta name="theme-color" content="#101a22">
+  <title>J Global Solutions | Architecture &amp; Construction Consultancy</title>
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=DM+Serif+Display:ital@0;1&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="is-loading">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="loader" id="loader" role="status" aria-live="polite" aria-label="Loading architectural sequence">
+    <div class="loader__content">
+      <a class="brand brand--loader" aria-hidden="true"><span class="brand__mark">JG</span><span>J Global Solutions</span></a>
+      <div class="loader__status"><span>Preparing your experience</span><strong><b id="load-percentage">0</b>%</strong></div>
+      <div class="loader__track" aria-hidden="true"><i id="load-progress"></i></div>
+    </div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#home" aria-label="J Global Solutions home">
+      <span class="brand__mark" aria-hidden="true">JG</span>
+      <span class="brand__name">J Global <small>Solutions</small></span>
+    </a>
+
+    <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
+      <span>Menu</span>
+      <i aria-hidden="true"></i>
+      <i aria-hidden="true"></i>
+    </button>
+
+    <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+      <div class="site-nav__links">
+        <a href="#home"><span>01</span>Home</a>
+        <a href="#about"><span>02</span>About</a>
+        <a href="#services"><span>03</span>Services</a>
+        <a href="#process"><span>04</span>Process</a>
+        <a href="#contact"><span>05</span>Contact</a>
+      </div>
+      <a class="header-cta" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
+      <div class="site-nav__mobile-meta">
+        <a href="mailto:info@jglobalsolutions.lk">info@jglobalsolutions.lk</a>
+        <span>Colombo · Sri Lanka</span>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="sequence" id="home" aria-label="A residence progressing from blueprint through construction to completed interior">
+      <div class="sequence__stage">
+        <canvas id="sequence-canvas" aria-hidden="true"></canvas>
+        <div class="sequence__wash" aria-hidden="true"></div>
+
+        <div class="sequence__counter" aria-hidden="true">
+          <span>Blueprint</span>
+          <div><i id="sequence-progress"></i></div>
+          <span>Handover</span>
+        </div>
+
+        <div class="sequence__copy">
+          <article class="frame-message frame-message--left frame-message--top" data-overlay data-fade-start="0.05" data-peak-start="0.10" data-peak-end="0.17" data-fade-end="0.23">
+            <h1>Vision, Site<br>&amp; Feasibility</h1>
+            <p>We define the brief, test site potential, align investment priorities, and establish a clear route forward.</p>
+          </article>
+
+          <article class="frame-message frame-message--right frame-message--top" data-overlay data-fade-start="0.23" data-peak-start="0.28" data-peak-end="0.35" data-fade-end="0.41">
+            <h2>Design &amp; Technical<br>Coordination</h2>
+            <p>We bring architects, engineers, and specialist consultants together around one considered project vision.</p>
+          </article>
+
+          <article class="frame-message frame-message--left frame-message--bottom" data-overlay data-fade-start="0.41" data-peak-start="0.46" data-peak-end="0.53" data-fade-end="0.59">
+            <h2>Documentation<br>&amp; Approvals</h2>
+            <p>We coordinate drawings, submissions, and regulatory requirements to keep the project moving with confidence.</p>
+          </article>
+
+          <article class="frame-message frame-message--right frame-message--bottom" data-overlay data-fade-start="0.59" data-peak-start="0.64" data-peak-end="0.72" data-fade-end="0.79">
+            <h2>Construction<br>with Clarity</h2>
+            <p>We guide contractor selection, cost documentation, progress monitoring, and communication through delivery.</p>
+          </article>
+
+          <article class="frame-message frame-message--right frame-message--top" data-overlay data-fade-start="0.80" data-peak-start="0.88" data-peak-end="1" data-fade-end="1" data-hold="true">
+            <h2>Interiors to<br>Handover</h2>
+            <p>We coordinate fit-out, landscape, and final details until every space feels resolved and ready to live in.</p>
+          </article>
+        </div>
+
+        <div class="scroll-hint" aria-hidden="true"><i></i><span>Scroll to construct</span></div>
+      </div>
+    </section>
+
+    <section class="intro section" id="about">
+      <div class="shell">
+        <div class="section-label"><span>01</span><p>About J Global</p></div>
+        <div class="intro__headline reveal">
+          <p class="intro__eyebrow">Architecture and construction consultancy · Sri Lanka</p>
+          <h2>A clearer way to turn<br><em>ambition into place.</em></h2>
+        </div>
+        <div class="intro__body">
+          <p class="intro__lead reveal">J Global Solutions connects your vision with Sri Lanka’s trusted architecture, engineering, and construction professionals.</p>
+          <div class="intro__detail reveal">
+            <p>We study the character, scope, and practical needs of every project, then assemble the architects, engineers, consultants, contractors, and specialists best suited to deliver it.</p>
+            <a class="arrow-link" href="#services">Explore our expertise <span aria-hidden="true">↘</span></a>
+          </div>
+        </div>
+
+        <div class="credentials">
+          <article class="credential reveal"><strong><span data-count="20">20</span><sup>+</sup></strong><p>Years of industry expertise</p></article>
+          <article class="credential reveal"><strong><span data-count="100">100</span><sup>+</sup></strong><p>Evaluated partner firms</p></article>
+          <blockquote class="reveal">“One considered point of contact—from first conversation to final detail.”</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="principles section">
+      <div class="shell">
+        <div class="section-label section-label--light"><span>02</span><p>Why J Global</p></div>
+        <div class="principles__intro">
+          <h2 class="reveal">Built around your<br><em>best interests.</em></h2>
+          <p class="reveal">Independent guidance and carefully selected expertise create a more confident way to design, approve, and build.</p>
+        </div>
+        <div class="principle-grid">
+          <article class="principle reveal"><span>01</span><div><h3>Trusted Guidance</h3><p>Clear, impartial direction shaped around your priorities, budget, and ambitions.</p></div></article>
+          <article class="principle reveal"><span>02</span><div><h3>Expert Network</h3><p>Access to evaluated professionals across architecture, engineering, and construction.</p></div></article>
+          <article class="principle reveal"><span>03</span><div><h3>Client-Led Consultation</h3><p>Your goals lead every recommendation, from early feasibility through delivery.</p></div></article>
+          <article class="principle reveal"><span>04</span><div><h3>Coordinated Delivery</h3><p>A streamlined path through complex decisions, specialist teams, and approvals.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="environments section" aria-labelledby="environments-title">
+      <div class="shell">
+        <div class="section-label"><span>03</span><p>Selected environments</p></div>
+        <div class="environments__intro">
+          <h2 class="reveal" id="environments-title">Spaces shaped by<br><em>light, life, and detail.</em></h2>
+          <p class="reveal">Beyond the structure, we help coordinate interiors where proportion, material, and everyday rituals come together.</p>
+        </div>
+        <div class="image-story">
+          <figure class="image-story__hero reveal" data-parallax="0.025">
+            <div><img src="images/interior-living-room.png" alt="Double-height tropical-modern living room opening to a courtyard" loading="lazy" decoding="async"></div>
+            <figcaption><strong>Living environments</strong><span>Light · Volume · Connection</span></figcaption>
+          </figure>
+          <figure class="image-story__side reveal" data-parallax="0.035">
+            <div><img src="images/interior-stair-gallery.png" alt="Sculptural staircase beside a limestone wall and tropical garden" loading="lazy" decoding="async"></div>
+            <figcaption><strong>Spatial transitions</strong><span>Craft · Rhythm · Detail</span></figcaption>
+          </figure>
+          <figure class="image-story__side reveal" data-parallax="0.03">
+            <div><img src="images/interior-kitchen.png" alt="Luxury open-plan kitchen and dining room at blue hour" loading="lazy" decoding="async"></div>
+            <figcaption><strong>Everyday rituals</strong><span>Warmth · Material · Ease</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="shell">
+        <div class="section-label section-label--light"><span>04</span><p>Consultancy services</p></div>
+        <div class="services__intro">
+          <h2 class="reveal">The right expertise,<br><em>at the right moment.</em></h2>
+          <p class="reveal">Five connected areas of support, curated around the real needs of your project.</p>
+        </div>
+        <div class="service-list">
+          <details class="service reveal" open>
+            <summary><span>01</span><h3>Design Services</h3><i aria-hidden="true"></i></summary>
+            <div class="service__body"><p>2D and 3D design, walkthroughs, landscape planning, detailed drawings, AutoCAD drawings, and renovation design.</p><a href="#contact">Discuss this service ↗</a></div>
+          </details>
+          <details class="service reveal">
+            <summary><span>02</span><h3>Architectural Services</h3><i aria-hidden="true"></i></summary>
+            <div class="service__body"><p>Architectural and structural drawings, MEP coordination, BOQ preparation, estimated statements, and fit-out support.</p><a href="#contact">Discuss this service ↗</a></div>
+          </details>
+          <details class="service reveal">
+            <summary><span>03</span><h3>Documentation &amp; Approvals</h3><i aria-hidden="true"></i></summary>
+            <div class="service__body"><p>Survey plans, council drawings, UDA submissions, regulatory coordination, and project approvals.</p><a href="#contact">Discuss this service ↗</a></div>
+          </details>
+          <details class="service reveal">
+            <summary><span>04</span><h3>Land Evaluation</h3><i aria-hidden="true"></i></summary>
+            <div class="service__body"><p>Site visits, soil testing, NBRO clearance support, feasibility assessments, moodboards, and ROI planning.</p><a href="#contact">Discuss this service ↗</a></div>
+          </details>
+          <details class="service reveal">
+            <summary><span>05</span><h3>Construction &amp; Project Management</h3><i aria-hidden="true"></i></summary>
+            <div class="service__body"><p>Civil construction coordination, interior and exterior work, quantity surveying, vendor evaluation, progress monitoring, and tender documentation.</p><a href="#contact">Discuss this service ↗</a></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="process section" id="process">
+      <div class="shell">
+        <div class="section-label"><span>05</span><p>Our process</p></div>
+        <div class="process__intro">
+          <h2 class="reveal">Four stages.<br><em>One clear journey.</em></h2>
+          <p class="reveal">A focused consultation process that keeps decisions clear and expertise aligned from idea to delivery.</p>
+        </div>
+        <ol class="process-track">
+          <li class="reveal"><span>01</span><div><h3>Understand Your Vision</h3><p>We explore your goals, lifestyle, budget, timeline, and site in one focused initial consultation.</p></div></li>
+          <li class="reveal"><span>02</span><div><h3>Evaluate the Project</h3><p>We assess scope, constraints, approvals, commercial priorities, and the expertise required.</p></div></li>
+          <li class="reveal"><span>03</span><div><h3>Connect the Right Experts</h3><p>We recommend project-suitable professionals and align the complete team around your brief.</p></div></li>
+          <li class="reveal"><span>04</span><div><h3>Guide the Journey</h3><p>We support communication, decisions, and coordination through each stage of delivery.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="shell contact__grid">
+        <div class="contact__intro reveal">
+          <span class="contact__label">Begin a project</span>
+          <h2>Let’s build<br><em>something exceptional.</em></h2>
+          <p>Tell us about your vision. We’ll help connect you with the expertise needed to bring it to life.</p>
+          <div class="contact__links"><a href="mailto:info@jglobalsolutions.lk">info@jglobalsolutions.lk</a><a href="tel:+94770000000">+94 77 000 0000</a></div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form">
+          <div class="field-row">
+            <label><span>Name</span><input type="text" name="name" autocomplete="name" required></label>
+            <label><span>Email</span><input type="email" name="email" autocomplete="email" required></label>
+          </div>
+          <div class="field-row">
+            <label><span>Phone</span><input type="tel" name="phone" autocomplete="tel" required></label>
+            <label><span>Service of interest</span><select name="service" required><option value="" selected disabled>Select a service</option><option>Design Services</option><option>Architectural Services</option><option>Documentation and Approvals</option><option>Land Evaluation</option><option>Construction and Project Management</option></select></label>
+          </div>
+          <label><span>Project message</span><textarea name="message" rows="4" placeholder="Tell us about your site, vision, and timeline…" required></textarea></label>
+          <div class="form-footer"><button class="primary-button" type="submit">Start a conversation <span aria-hidden="true">↗</span></button><p id="form-status" aria-live="polite"></p></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer__main">
+        <div class="footer__brand"><a class="brand" href="#home"><span class="brand__mark">JG</span><span class="brand__name">J Global <small>Solutions</small></span></a><p>Independent architecture and construction consultancy connecting ambitious projects with trusted Sri Lankan expertise.</p></div>
+        <div class="footer__column"><h3>Navigate</h3><a href="#about">About</a><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
+        <div class="footer__column"><h3>Contact</h3><a href="mailto:info@jglobalsolutions.lk">Email us</a><a href="tel:+94770000000">Call us</a><span>Colombo, Sri Lanka</span></div>
+        <div class="footer__column"><h3>Social</h3><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">Facebook</a></div>
+      </div>
+      <div class="footer__bottom"><span>© <span id="current-year"></span> J Global Solutions</span><span>Architecture · Engineering · Construction</span><a href="#home">Back to top ↑</a></div>
+    </div>
+  </footer>
+
+  <noscript><div class="noscript">JavaScript is required for the architectural scroll sequence. The complete consultancy content remains available below.</div></noscript>
+</body>
+</html>
